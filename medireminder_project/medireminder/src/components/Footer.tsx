@@ -1,8 +1,8 @@
 import { Pill, Mail, Facebook, Twitter, Instagram, Linkedin, Apple } from 'lucide-react';
 import { useLanguage } from '../i18n';
 
-const APP_STORE_URL = 'https://apps.apple.com/app/YOUR_APP_ID';
-const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=YOUR_PACKAGE_ID';
+const APP_STORE_URL = 'https://apps.apple.com/th/app/dosebuddy-medication-tracker/id6763342414?l=th';
+const PLAY_STORE_URL = '#';
 
 const Footer = () => {
   const { t } = useLanguage();
@@ -65,18 +65,16 @@ const Footer = () => {
                 </svg>
                 <span className="text-gray-300">App Store</span>
               </a>
-              <a
-                href={PLAY_STORE_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-2 bg-gray-800 hover:bg-gray-700 px-3 py-2 rounded-lg transition-colors text-sm"
-                aria-label="Get it on Google Play"
+              <div
+                className="flex items-center gap-2 bg-gray-800 px-3 py-2 rounded-lg text-sm cursor-not-allowed opacity-50 relative"
+                title="Coming Soon"
+                aria-label="Google Play – Coming Soon"
               >
                 <svg className="w-5 h-5 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                   <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 01-.61-.92V2.734a1 1 0 01.609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 010 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/>
                 </svg>
-                <span className="text-gray-300">Google Play</span>
-              </a>
+                <span className="text-gray-400">Google Play — Soon</span>
+              </div>
             </div>
 
             {/* Social links */}

@@ -5,6 +5,8 @@
 @layer base {
   :root {
     --radius: 0.75rem;
+    /* Height of bottom nav + safe area — used to pad the footer */
+    --bottom-nav-h: 4rem; /* 64px = h-16 */
   }
 
   html {
@@ -15,15 +17,18 @@
     @apply bg-white text-gray-800 antialiased;
   }
 
-  /* Improve text rendering */
   * {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
 
-  /* Focus visible for accessibility */
   :focus-visible {
     @apply outline-2 outline-primary outline-offset-2;
+  }
+
+  /* Push footer content above the bottom nav on mobile */
+  footer {
+    @apply pb-16 md:pb-0;
   }
 }
 
@@ -31,7 +36,8 @@
   .btn-primary {
     @apply bg-primary text-white px-5 py-2.5 rounded-xl font-semibold text-sm
            transition-all duration-200 hover:bg-primary-dark
-           hover:shadow-lg active:scale-95 focus-visible:outline-2 focus-visible:outline-primary focus-visible:outline-offset-2;
+           hover:shadow-lg active:scale-95
+           focus-visible:outline-2 focus-visible:outline-primary focus-visible:outline-offset-2;
   }
 
   .btn-secondary {
@@ -58,14 +64,13 @@
   }
 }
 
-/* Reduced motion */
+/* Honour prefers-reduced-motion */
 @media (prefers-reduced-motion: reduce) {
   * {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
-
   html {
     scroll-behavior: auto;
   }
