@@ -14,35 +14,59 @@
   body {
     @apply bg-white text-gray-800 antialiased;
   }
+
+  /* Improve text rendering */
+  * {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Focus visible for accessibility */
+  :focus-visible {
+    @apply outline-2 outline-primary outline-offset-2;
+  }
 }
 
 @layer components {
   .btn-primary {
-    @apply bg-primary text-white px-6 py-3 rounded-xl font-semibold
-           transition-all duration-300 hover:bg-primary-dark
-           hover:shadow-lg active:scale-95;
+    @apply bg-primary text-white px-5 py-2.5 rounded-xl font-semibold text-sm
+           transition-all duration-200 hover:bg-primary-dark
+           hover:shadow-lg active:scale-95 focus-visible:outline-2 focus-visible:outline-primary focus-visible:outline-offset-2;
   }
 
   .btn-secondary {
-    @apply bg-white text-primary border-2 border-primary px-6 py-3
-           rounded-xl font-semibold transition-all duration-300
+    @apply bg-white text-primary border-2 border-primary px-5 py-2.5
+           rounded-xl font-semibold text-sm transition-all duration-200
            hover:bg-primary-50 hover:shadow-lg active:scale-95;
   }
 
   .section-padding {
-    @apply py-16 md:py-24 lg:py-32;
+    @apply py-14 md:py-20 lg:py-28;
   }
 
   .section-title {
-    @apply text-3xl md:text-4xl lg:text-5xl font-bold text-gray-800
-           leading-tight text-center mb-6;
+    @apply text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-800
+           leading-tight text-center mb-5;
   }
 
   .section-subtitle {
-    @apply text-lg md:text-xl text-gray-600 text-center max-w-2xl mx-auto mb-12;
+    @apply text-base md:text-lg text-gray-600 text-center max-w-2xl mx-auto mb-10;
   }
 
   .card-hover {
     @apply transition-all duration-300 hover:shadow-soft-lg hover:-translate-y-1;
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  html {
+    scroll-behavior: auto;
   }
 }
