@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useLanguage, LanguageSwitcher } from '../i18n';
-import logo from './logo.png';
+import logo from './logo-badge.png';
 
 const APP_STORE_URL = 'https://apps.apple.com/th/app/dosebuddy-medication-tracker/id6763342414?l=th';
 

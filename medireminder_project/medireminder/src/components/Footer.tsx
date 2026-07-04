@@ -1,6 +1,6 @@
 import { Mail, Facebook, Twitter, Instagram, Linkedin, Apple } from 'lucide-react';
 import { useLanguage } from '../i18n';
-import logo from './logo.png';
+import logo from './logo-badge.png';
 
 const APP_STORE_URL = 'https://apps.apple.com/th/app/dosebuddy-medication-tracker/id6763342414?l=th';
 const PLAY_STORE_URL = '#';
@@ -41,7 +41,7 @@ const Footer = () => {
           {/* Brand */}
           <div className="sm:col-span-2 lg:col-span-1">
             <a href="#home" className="flex items-center gap-2 mb-5" aria-label="Docsage home">
-              <img src={logo} alt="DocSage logo" className="h-9 w-auto object-contain bg-white rounded-lg p-1 flex-shrink-0" />
+              <img src={logo} alt="DocSage logo" className="h-9 w-auto object-contain rounded-lg flex-shrink-0" />
               <span className="text-xl font-bold">
                 Doc<span className="text-primary-light">Sage</span>
               </span>
