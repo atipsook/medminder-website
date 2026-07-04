@@ -1,5 +1,6 @@
-import { Pill, Mail, Facebook, Twitter, Instagram, Linkedin, Apple } from 'lucide-react';
+import { Mail, Facebook, Twitter, Instagram, Linkedin, Apple } from 'lucide-react';
 import { useLanguage } from '../i18n';
+import logo from './logo.png';
 
 const APP_STORE_URL = 'https://apps.apple.com/th/app/dosebuddy-medication-tracker/id6763342414?l=th';
 const PLAY_STORE_URL = '#';
@@ -19,32 +20,30 @@ const Footer = () => {
     { name: t.privacyPolicy, href: '/privacy' },
     { name: t.termsOfService, href: '/terms' },
     { name: t.accessibility, href: '/accessibility' },
-    { name: t.supportCenter, href: 'mailto:support@medireminder.com' },
+    { name: t.supportCenter, href: 'mailto:support@Docsage.com' },
   ];
 
   const socialLinks = [
-    { name: 'Facebook', icon: Facebook, href: 'https://facebook.com/medireminder' },
-    { name: 'Twitter', icon: Twitter, href: 'https://twitter.com/medireminder' },
-    { name: 'Instagram', icon: Instagram, href: 'https://instagram.com/medireminder' },
-    { name: 'LinkedIn', icon: Linkedin, href: 'https://linkedin.com/company/medireminder' },
+    { name: 'Facebook', icon: Facebook, href: 'https://facebook.com/Docsage' },
+    { name: 'Twitter', icon: Twitter, href: 'https://twitter.com/Docsage' },
+    { name: 'Instagram', icon: Instagram, href: 'https://instagram.com/Docsage' },
+    { name: 'LinkedIn', icon: Linkedin, href: 'https://linkedin.com/company/Docsage' },
   ];
 
   return (
     <footer className="bg-gray-900 text-white pt-14 pb-8" itemScope itemType="https://schema.org/Organization">
-      <meta itemProp="name" content="MediReminder" />
-      <meta itemProp="url" content="https://medireminder.app/" />
+      <meta itemProp="name" content="Docsage" />
+      <meta itemProp="url" content="https://Docsage.app/" />
 
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         {/* Main Footer Content */}
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
           {/* Brand */}
           <div className="sm:col-span-2 lg:col-span-1">
-            <a href="#home" className="flex items-center gap-2 mb-5" aria-label="MediReminder home">
-              <div className="w-9 h-9 bg-gradient-to-br from-primary to-secondary rounded-xl flex items-center justify-center flex-shrink-0">
-                <Pill className="w-5 h-5 text-white" aria-hidden="true" />
-              </div>
+            <a href="#home" className="flex items-center gap-2 mb-5" aria-label="Docsage home">
+              <img src={logo} alt="DocSage logo" className="h-9 w-auto object-contain bg-white rounded-lg p-1 flex-shrink-0" />
               <span className="text-xl font-bold">
-                Medi<span className="text-primary-light">Reminder</span>
+                Doc<span className="text-primary-light">Sage</span>
               </span>
             </a>
             <p className="text-gray-400 leading-relaxed mb-6 text-sm">
@@ -135,9 +134,9 @@ const Footer = () => {
             <h4 className="text-sm font-semibold uppercase tracking-wider text-gray-300 mb-5">{t.contactUs}</h4>
             <ul className="space-y-3" role="list">
               <li>
-                <a href="mailto:support@medireminder.com" className="flex items-start gap-3 text-gray-400 hover:text-primary-light transition-colors group">
+                <a href="mailto:support@Docsage.com" className="flex items-start gap-3 text-gray-400 hover:text-primary-light transition-colors group">
                   <Mail className="w-4 h-4 text-primary mt-0.5 flex-shrink-0 group-hover:text-primary-light" aria-hidden="true" />
-                  <span className="text-sm" itemProp="email">support@medireminder.com</span>
+                  <span className="text-sm" itemProp="email">support@Docsage.com</span>
                 </a>
               </li>
             </ul>
@@ -148,7 +147,7 @@ const Footer = () => {
         <div className="border-t border-gray-800 pt-6">
           <div className="flex flex-col sm:flex-row justify-between items-center gap-4">
             <p className="text-gray-500 text-xs text-center sm:text-left">
-              © {currentYear} MediReminder. All rights reserved.
+              © {currentYear} Docsage. All rights reserved.
             </p>
             <nav className="flex flex-wrap items-center justify-center gap-4" aria-label="Legal links">
               {[

@@ -46,7 +46,7 @@ const Benefits = () => {
             {t.whyChooseUs}
           </span>
           <h2 id="benefits-heading" className="section-title">
-            {t.benefitsTitle} <span className="text-primary">MediReminder</span>
+            {t.benefitsTitle} <span className="text-primary">Docsage</span>
           </h2>
           <p className="section-subtitle">
             {t.benefitsSubtitle}
