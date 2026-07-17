@@ -109,7 +109,7 @@ const FAQ = () => {
             {t.faqContact}
           </p>
           <a
-            href="mailto:support@Docsage.com"
+            href="mailto:support@docsage.com"
             className="btn-secondary inline-flex items-center gap-2 text-sm"
           >
             {t.contactSupport}

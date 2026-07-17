@@ -1,4 +1,4 @@
-// MediReminder - Medicine Reminder App Landing Page
+// DocSage - Medicine Reminder App Landing Page
 // A modern, responsive landing page built with React and Tailwind CSS
 
 import Navbar from './components/Navbar';

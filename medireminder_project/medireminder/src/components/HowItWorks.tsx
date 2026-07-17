@@ -14,6 +14,8 @@ const HowItWorks = () => {
       description: t.addMedicationDesc,
       color: 'from-primary to-primary-dark',
       bgLight: 'bg-primary-50',
+      image: '/images/addmed.jpg',
+      imageAlt: 'Adding a new medicine in the DocSage medicine reminder app',
     },
     {
       number: '2',
@@ -22,6 +24,8 @@ const HowItWorks = () => {
       description: t.setScheduleDesc,
       color: 'from-secondary to-secondary-dark',
       bgLight: 'bg-secondary-50',
+      image: '/images/schedule.jpg',
+      imageAlt: 'Setting up a daily medication schedule with dose times in DocSage',
     },
     {
       number: '3',
@@ -30,6 +34,8 @@ const HowItWorks = () => {
       description: t.getRemindedDesc,
       color: 'from-accent to-accent-dark',
       bgLight: 'bg-amber-50',
+      image: '/images/home.jpg',
+      imageAlt: 'DocSage pill reminder notification that improves medicine adherence',
     },
   ];
 
@@ -78,6 +84,16 @@ const HowItWorks = () => {
               <p className="text-gray-600 max-w-xs mx-auto leading-relaxed text-sm md:text-base">
                 {step.description}
               </p>
+
+              {/* Step screenshot */}
+              <div className="mt-6 mx-auto w-40 sm:w-44 rounded-2xl overflow-hidden shadow-soft border border-gray-100 bg-white">
+                <img
+                  src={step.image}
+                  alt={step.imageAlt}
+                  loading="lazy"
+                  className="w-full h-auto block"
+                />
+              </div>
             </div>
           ))}
         </div>

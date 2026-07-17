@@ -77,42 +77,35 @@ const Features = () => {
           ))}
         </div>
 
+        {/* Dashboard screenshot */}
+        <div className="mt-12 md:mt-16 flex justify-center">
+          <div className="rounded-2xl overflow-hidden shadow-soft border border-gray-100 max-w-3xl w-full">
+            <img
+              src="/images/promotepic2.webp"
+              alt="DocSage medicine tracker dashboard showing today's medication schedule and adherence progress"
+              loading="lazy"
+              className="w-full h-auto block"
+            />
+          </div>
+        </div>
+
         {/* Trust Banner */}
         <div className="mt-12 md:mt-16 bg-gradient-to-r from-primary-50 via-white to-secondary-50 rounded-2xl md:rounded-3xl p-6 md:p-10 lg:p-12 border border-primary-100">
-          <div className="grid md:grid-cols-2 gap-8 items-center">
-            <div>
-              <h3 className="text-2xl md:text-3xl font-bold text-gray-800 mb-3">
-                {t.trustedByProfessionals}
-              </h3>
-              <p className="text-gray-600 mb-6 text-sm md:text-base">
-                {t.trustedByProfessionalsDesc}
-              </p>
-              <ul className="space-y-3" role="list">
-                {trustItems.map((item, index) => (
-                  <li key={index} className="flex items-center text-gray-700 text-sm">
-                    <CheckCircle className="w-4 h-4 text-secondary mr-3 flex-shrink-0" aria-hidden="true" />
-                    {item}
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div className="flex justify-center">
-              <div className="bg-white rounded-2xl p-5 shadow-soft max-w-xs w-full border border-gray-100">
-                <div className="flex items-center gap-4 mb-3">
-                  <div className="w-11 h-11 bg-primary-50 rounded-xl flex items-center justify-center flex-shrink-0">
-                    <span className="text-xl" aria-hidden="true">🏥</span>
-                  </div>
-                  <div>
-                    <p className="font-bold text-gray-800 text-sm">{t.healthcareAward}</p>
-                    <p className="text-xs text-gray-500">{t.bestMedApp}</p>
-                  </div>
-                </div>
-                <p className="text-gray-600 italic text-sm leading-relaxed">
-                  {t.healthcareQuote}
-                </p>
-                <p className="text-xs text-gray-400 mt-2">— Dr. Sarah Johnson, MD</p>
-              </div>
-            </div>
+          <div className="max-w-2xl mx-auto text-center">
+            <h3 className="text-2xl md:text-3xl font-bold text-gray-800 mb-3">
+              {t.trustedByProfessionals}
+            </h3>
+            <p className="text-gray-600 mb-6 text-sm md:text-base">
+              {t.trustedByProfessionalsDesc}
+            </p>
+            <ul className="space-y-3 inline-block text-left" role="list">
+              {trustItems.map((item, index) => (
+                <li key={index} className="flex items-center text-gray-700 text-sm">
+                  <CheckCircle className="w-4 h-4 text-secondary mr-3 flex-shrink-0" aria-hidden="true" />
+                  {item}
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </div>

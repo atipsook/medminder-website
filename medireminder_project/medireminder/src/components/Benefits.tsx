@@ -29,7 +29,7 @@ const Benefits = () => {
       icon: Users,
       title: t.easyForEveryone,
       description: t.easyForEveryoneDesc,
-      stat: '4.9/5',
+      stat: '5/5',
       statLabel: t.easeOfUse,
       bgColor: 'bg-purple-50',
       iconColor: 'text-purple-500',
@@ -46,7 +46,7 @@ const Benefits = () => {
             {t.whyChooseUs}
           </span>
           <h2 id="benefits-heading" className="section-title">
-            {t.benefitsTitle} <span className="text-primary">Docsage</span>
+            {t.benefitsTitle} <span className="text-primary">DocSage</span>
           </h2>
           <p className="section-subtitle">
             {t.benefitsSubtitle}
@@ -107,7 +107,7 @@ const Benefits = () => {
                 <div className="w-full h-full bg-gradient-to-br from-primary-100 to-secondary-100 rounded-full flex items-center justify-center">
                   <div className="w-3/4 h-3/4 bg-white rounded-full flex items-center justify-center shadow-inner">
                     <div className="text-center px-4">
-                      <p className="text-4xl md:text-5xl font-bold text-primary leading-none">50K+</p>
+                      <p className="text-4xl md:text-5xl font-bold text-primary leading-none">20+</p>
                       <p className="text-gray-500 text-sm mt-1.5">{t.happyUsers}</p>
                     </div>
                   </div>

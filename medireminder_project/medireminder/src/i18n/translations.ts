@@ -1,4 +1,4 @@
-// i18n - Internationalization support for MediReminder
+// i18n - Internationalization support for DocSage
 
 export type Language = 'en' | 'th';
 
@@ -39,9 +39,6 @@ export interface Translations {
   drugWarnings: string;
   refillReminders: string;
   multiLanguage: string;
-  healthcareAward: string;
-  bestMedApp: string;
-  healthcareQuote: string;
 
   // How It Works
   simpleProcess: string;
@@ -136,7 +133,7 @@ export const translations: Record<Language, Translations> = {
     healthPriority: 'Your Health, Our Priority',
     heroTitle: 'Never Miss a',
     heroTitleAccent: 'Dose Again',
-    heroDescription: 'Docsage helps you remember to take your medication on time through smart notifications, simple scheduling, and an easy-to-use interface.',
+    heroDescription: 'DocSage helps you remember to take your medication on time through smart notifications, simple scheduling, and an easy-to-use interface.',
     downloadNow: 'Download Now',
     learnMore: 'Learn More',
     downloads: 'Downloads',
@@ -146,7 +143,7 @@ export const translations: Record<Language, Translations> = {
     // Features
     keyFeatures: 'Key Features',
     featuresTitle: 'Everything You Need for',
-    featuresSubtitle: 'Docsage provides all the tools you need to manage your medications effectively and maintain your health routine.',
+    featuresSubtitle: 'DocSage provides all the tools you need to manage your medications effectively and maintain your health routine.',
     medicationReminders: 'Medication Reminders',
     medicationRemindersDesc: "Get timely notifications when it's time to take your medicine. Never miss a dose again with customizable reminder alerts.",
     easyScheduling: 'Easy Scheduling',
@@ -155,20 +152,17 @@ export const translations: Record<Language, Translations> = {
     notificationsTrackingDesc: "Track your medication history and receive persistent notifications until you confirm you've taken your dose.",
     caregiverSupport: 'Caregiver Support',
     caregiverSupportDesc: 'Share medication schedules with family members or caregivers. They can monitor your adherence and receive alerts.',
-    trustedByProfessionals: 'Trusted by Healthcare Professionals',
-    trustedByProfessionalsDesc: 'Docsage is recommended by doctors and pharmacists worldwide. Our app helps patients stay on track with their medication regimens and improves overall health outcomes.',
-    hipaaCompliant: 'HIPAA compliant data security',
+    trustedByProfessionals: 'Built to Improve Medicine Adherence',
+    trustedByProfessionalsDesc: 'DocSage helps you stay on track with your medication schedule and build lasting medicine adherence habits, day after day.',
+    hipaaCompliant: 'Your data stays private on your device',
     drugWarnings: 'Drug interaction warnings',
     refillReminders: 'Prescription refill reminders',
     multiLanguage: 'Multi-language support',
-    healthcareAward: 'HealthCare Awards 2025',
-    bestMedApp: 'Best Medication App',
-    healthcareQuote: '"Docsage has significantly improved patient adherence in our practice."',
 
     // How It Works
     simpleProcess: 'Simple Process',
     howItWorksTitle: 'How It',
-    howItWorksSubtitle: 'Getting started with Docsage is easy. Just follow these three simple steps to never miss a medication dose again.',
+    howItWorksSubtitle: 'Getting started with DocSage is easy. Just follow these three simple steps to never miss a medication dose again.',
     addMedication: 'Add Your Medication',
     addMedicationDesc: 'Simply enter your medication name, dosage, and frequency. You can add multiple medications and customize each one.',
     setSchedule: 'Set Your Schedule',
@@ -181,7 +175,7 @@ export const translations: Record<Language, Translations> = {
     // Benefits
     whyChooseUs: 'Why Choose Us',
     benefitsTitle: 'Benefits of Using',
-    benefitsSubtitle: 'Discover how Docsage can improve your daily life and help you maintain better health habits.',
+    benefitsSubtitle: 'Discover how DocSage can improve your daily life and help you maintain better health habits.',
     improvedHealth: 'Improved Health Consistency',
     improvedHealthDesc: 'Stay consistent with your medication schedule. Studies show that regular medication adherence leads to better health outcomes and faster recovery.',
     adherenceRate: 'Adherence Rate',
@@ -191,7 +185,7 @@ export const translations: Record<Language, Translations> = {
     easyForEveryone: 'Easy for Everyone',
     easyForEveryoneDesc: 'Designed with simplicity in mind. Large buttons, clear text, and intuitive navigation make it perfect for elderly users and everyone else.',
     easeOfUse: 'Ease of Use',
-    moreReasonsTitle: 'More Reasons to Choose Docsage',
+    moreReasonsTitle: 'More Reasons to Choose DocSage',
     freeToUse: 'Completely free to use with no hidden charges',
     worksOffline: "Works offline - no internet required for reminders",
     securePrivate: 'Secure and private - your data stays on your device',
@@ -202,7 +196,7 @@ export const translations: Record<Language, Translations> = {
     // Testimonials
     testimonials: 'Testimonials',
     testimonialsTitle: 'What Our Users',
-    testimonialsSubtitle: 'Join thousands of satisfied users who have transformed their medication management with Docsage.',
+    testimonialsSubtitle: 'Join our growing community of users who have transformed their medication management with DocSage.',
     yearsOld: 'years old',
     downloadOn: 'Download on',
 
@@ -211,18 +205,18 @@ export const translations: Record<Language, Translations> = {
     faqSubtitle: "Got questions? We've got answers. If you can't find what you're looking for, feel free to contact our support team.",
     faqContact: "Still have questions? We're here to help.",
     contactSupport: 'Contact Support',
-    isFree: 'Is Docsage free to use?',
-    isFreeAns: 'Yes! Docsage is completely free to download and use. We offer all core features at no cost. We may introduce premium features in the future, but all essential medication reminder functionality will remain free forever.',
+    isFree: 'Is DocSage free to use?',
+    isFreeAns: 'Yes! DocSage is completely free to download and use. We offer all core features at no cost. We may introduce premium features in the future, but all essential medication reminder functionality will remain free forever.',
     howReminderWorks: 'How does the reminder system work?',
-    howReminderWorksAns: "Once you set up your medication schedule, Docsage will send you notifications at the specified times. You can customize notification sounds and intensity. The app will keep reminding you until you confirm you've taken your medication.",
+    howReminderWorksAns: "Once you set up your medication schedule, DocSage will send you notifications at the specified times. You can customize notification sounds and intensity. The app will keep reminding you until you confirm you've taken your medication.",
     isSecure: 'Is my health data secure and private?',
-    isSecureAns: 'Absolutely. Your privacy is our top priority. All your medication data is stored securely on your device and is never shared with third parties. We comply with HIPAA guidelines and use industry-standard encryption to protect your information.',
+    isSecureAns: 'Absolutely. Your privacy is our top priority. All your medication data is stored securely on your device and is never shared with third parties. We use industry-standard practices to protect your information.',
     canFamilySee: 'Can family members or caregivers see my medication schedule?',
     canFamilySeeAns: "Yes! Our caregiver support feature allows you to share your medication schedule with trusted family members or caregivers. They can view your schedule and receive alerts if you miss a dose, providing peace of mind for everyone involved.",
     noInternet: 'What happens if I don\'t have internet access?',
-    noInternetAns: 'Docsage works completely offline! All your medication schedules are stored locally on your device, and reminders will work even without an internet connection. When you regain connectivity, any sync features will resume automatically.',
-    multiplePeople: 'Can I use Docsage for multiple people or pets?',
-    multiplePeopleAns: "Currently, Docsage is designed for individual use. However, you can add multiple medications for yourself in one account. We're working on adding family profiles in future updates to support managing medications for multiple family members.",
+    noInternetAns: 'DocSage works completely offline! All your medication schedules are stored locally on your device, and reminders will work even without an internet connection. When you regain connectivity, any sync features will resume automatically.',
+    multiplePeople: 'Can I use DocSage for multiple people or pets?',
+    multiplePeopleAns: "Currently, DocSage is designed for individual use. However, you can add multiple medications for yourself in one account. We're working on adding family profiles in future updates to support managing medications for multiple family members.",
 
     // Footer
     quickLinks: 'Quick Links',
@@ -232,8 +226,8 @@ export const translations: Record<Language, Translations> = {
     accessibility: 'Accessibility',
     supportCenter: 'Support Center',
     contactUs: 'Contact Us',
-    footerDesc: 'Helping you never miss a dose. Docsage is your trusted companion for managing medications and maintaining better health.',
-    medicalDisclaimer: 'Medical Disclaimer: Docsage is designed to help you remember to take your medications, but it is not a substitute for professional medical advice. Always consult with your healthcare provider about your medications and health conditions. In case of emergency, call your local emergency services immediately.',
+    footerDesc: 'Helping you never miss a dose. DocSage is your trusted companion for managing medications and maintaining better health.',
+    medicalDisclaimer: 'Medical Disclaimer: DocSage is designed to help you remember to take your medications, but it is not a substitute for professional medical advice. Always consult with your healthcare provider about your medications and health conditions. In case of emergency, call your local emergency services immediately.',
 
     // App mockup
     goodMorning: 'Good Morning!',
@@ -256,7 +250,7 @@ export const translations: Record<Language, Translations> = {
     healthPriority: 'สุขภาพของคุณคือสิ่งสำคัญของเรา',
     heroTitle: 'ไม่พลาดการรับประทานยาอีก',
     heroTitleAccent: 'แม้แต่มื้อเดียว',
-    heroDescription: 'Docsage ช่วยให้คุณจำได้ทันเวลาโดยการแจ้งเตือนอัจฉริยะ การตั้งเวลาที่ง่าย และอินเตอร์เฟซที่ใช้งานง่าย',
+    heroDescription: 'DocSage ช่วยให้คุณจำได้ทันเวลาโดยการแจ้งเตือนอัจฉริยะ การตั้งเวลาที่ง่าย และอินเตอร์เฟซที่ใช้งานง่าย',
     downloadNow: 'ดาวน์โหลดเลย',
     learnMore: 'เรียนรู้เพิ่มเติม',
     downloads: 'การดาวน์โหลด',
@@ -266,7 +260,7 @@ export const translations: Record<Language, Translations> = {
     // Features
     keyFeatures: 'คุณสมบัติหลัก',
     featuresTitle: 'ทุกอย่างที่คุณต้องการเพื่อ',
-    featuresSubtitle: 'Docsage มอบเครื่องมือทั้งหมดที่คุณต้องการเพื่อจัดการยาอย่างมีประสิทธิภาพและรักษาสุขภาพของคุณ',
+    featuresSubtitle: 'DocSage มอบเครื่องมือทั้งหมดที่คุณต้องการเพื่อจัดการยาอย่างมีประสิทธิภาพและรักษาสุขภาพของคุณ',
     medicationReminders: 'การแจ้งเตือนการรับประทานยา',
     medicationRemindersDesc: 'รับการแจ้งเตือนทันทีเมื่อถึงเวลารับประทานยา ไม่พลาดมื้อยาอีกต่อไปด้วยการแจ้งเตือนที่ปรับแต่งได้',
     easyScheduling: 'การตั้งเวลาที่ง่าย',
@@ -275,20 +269,17 @@ export const translations: Record<Language, Translations> = {
     notificationsTrackingDesc: 'ติดตามประวัติการรับประทานยาและรับการแจ้งเตือนจนกว่าคุณจะยืนยันว่ารับประทานยาแล้ว',
     caregiverSupport: 'การสนับสนุนผู้ดูแล',
     caregiverSupportDesc: 'แบ่งปันตารางการรับประทานยากับครอบครัวหรือผู้ดูแล พวกเขาสามารถติดตามการรับประทานยาและรับการแจ้งเตือนได้',
-    trustedByProfessionals: 'ได้รับความไว้วางใจจากแพทย์ผู้เชี่ยวชาญ',
-    trustedByProfessionalsDesc: 'Docsage ได้รับการแนะนำจากแพทย์และเภสัชกรทั่วโลก แอปของเราช่วยให้ผู้ป่วยยึดติดกับการรับประทานยาได้ดีขึ้นและปรับปรุงสุขภาพโดยรวม',
-    hipaaCompliant: 'ความปลอดภัยข้อมูลตามมาตรฐาน HIPAA',
+    trustedByProfessionals: 'ออกแบบมาเพื่อการรับประทานยาที่สม่ำเสมอ',
+    trustedByProfessionalsDesc: 'DocSage ช่วยให้คุณรับประทานยาตามตารางอย่างสม่ำเสมอ และสร้างวินัยการใช้ยาที่ดีในทุกๆ วัน',
+    hipaaCompliant: 'ข้อมูลของคุณเก็บไว้ในอุปกรณ์อย่างเป็นส่วนตัว',
     drugWarnings: 'การเตือนปฏิกิริยาของยา',
     refillReminders: 'การแจ้งเตือนการสั่งยาใหม่',
     multiLanguage: 'รองรับหลายภาษา',
-    healthcareAward: 'รางวัล Healthcare 2025',
-    bestMedApp: 'แอปยาดีที่สุด',
-    healthcareQuote: '"Docsage ได้ปรับปรุงการรับประทานยาของผู้ป่วยในการดูแลของเราอย่างมาก"',
 
     // How It Works
     simpleProcess: 'กระบวนการง่ายๆ',
     howItWorksTitle: 'มันทำงาน',
-    howItWorksSubtitle: 'เริ่มต้นใช้งาน Docsage ได้ง่าย เพียงทำตามสามขั้นตอนง่ายๆ เพื่อไม่พลาดการรับประทานยาอีกต่อไป',
+    howItWorksSubtitle: 'เริ่มต้นใช้งาน DocSage ได้ง่าย เพียงทำตามสามขั้นตอนง่ายๆ เพื่อไม่พลาดการรับประทานยาอีกต่อไป',
     addMedication: 'เพิ่มยาของคุณ',
     addMedicationDesc: 'เพียงป้อนชื่อยา ขนาดยา และความถี่ คุณสามารถเพิ่มยาหลายชนิดและปรับแต่งแต่ละชนิดได้',
     setSchedule: 'ตั้งเวลา',
@@ -301,7 +292,7 @@ export const translations: Record<Language, Translations> = {
     // Benefits
     whyChooseUs: 'ทำไมต้องเลือกเรา',
     benefitsTitle: 'ประโยชน์ของการใช้',
-    benefitsSubtitle: 'ค้นพบว่า Docsage สามารถปรับปรุงชีวิตประจำวันของคุณและช่วยให้คุณรักษานิสัยสุขภาพที่ดีได้อย่างไร',
+    benefitsSubtitle: 'ค้นพบว่า DocSage สามารถปรับปรุงชีวิตประจำวันของคุณและช่วยให้คุณรักษานิสัยสุขภาพที่ดีได้อย่างไร',
     improvedHealth: 'ความสม่ำเสมอในการรักษาสุขภาพ',
     improvedHealthDesc: 'รักษาความสม่ำเสมอในการรับประทานยา การศึกษาชี้ว่าการรับประทานยาอย่างสม่ำเสมอนำไปสู่สุขภาพที่ดีขึ้นและการฟื้นตัวที่เร็วกว่า',
     adherenceRate: 'อัตราการรับประทานยา',
@@ -311,7 +302,7 @@ export const translations: Record<Language, Translations> = {
     easyForEveryone: 'ใช้งานง่ายสำหรับทุกคน',
     easyForEveryoneDesc: 'ออกแบบด้วยความเรียบง่าย ปุ่มใหญ่ ข้อความชัดเจน และการนำทางที่เข้าใจง่าย เหมาะสำหรับผู้สูงอายุและทุกคน',
     easeOfUse: 'ความง่ายในการใช้งาน',
-    moreReasonsTitle: 'เหตุผลเพิ่มเติมในการเลือก Docsage',
+    moreReasonsTitle: 'เหตุผลเพิ่มเติมในการเลือก DocSage',
     freeToUse: 'ใช้งานฟรีโดยไม่มีค่าใช้จ่ายที่ซ่อนไว้',
     worksOffline: 'ทำงานได้แม้ไม่มีอินเทอร์เน็ต - ไม่ต้องเชื่อมต่อเพื่อรับการแจ้งเตือน',
     securePrivate: 'ปลอดภัยและเป็นส่วนตัว - ข้อมูลของคุณอยู่ในอุปกรณ์ของคุณเท่านั้น',
@@ -322,7 +313,7 @@ export const translations: Record<Language, Translations> = {
     // Testimonials
     testimonials: 'เสียงจากผู้ใช้',
     testimonialsTitle: 'ผู้ใช้ของเราพูดอย่างไร',
-    testimonialsSubtitle: 'ร่วมกับผู้ใช้หลายพันคนที่ปรับเปลี่ยนการจัดการยาด้วย Docsage',
+    testimonialsSubtitle: 'ร่วมเป็นส่วนหนึ่งของผู้ใช้ที่ปรับเปลี่ยนการจัดการยาด้วย DocSage',
     yearsOld: 'ปี',
     downloadOn: 'ดาวน์โหลดบน',
 
@@ -331,18 +322,18 @@ export const translations: Record<Language, Translations> = {
     faqSubtitle: 'มีคำถามหรือไม่? เรามีคำตอบ หากคุณไม่พบสิ่งที่ต้องการ ติดต่อทีมสนับสนุนของเราได้เลย',
     faqContact: 'ยังมีคำถามอยู่หรือไม่? เราพร้อมช่วยเหลือ',
     contactSupport: 'ติดต่อสนับสนุน',
-    isFree: 'Docsage ใช้ฟรีหรือไม่?',
-    isFreeAns: 'ใช่! Docsage สามารถดาวน์โหลดและใช้งานได้ฟรีทั้งหมด เราเสนอคุณสมบัติหลักทั้งหมดโดยไม่มีค่าใช้จ่าย เราอาจเพิ่มคุณสมบัติพรีเมียมในอนาคต แต่คุณสมบัติการแจ้งเตือนยาที่จำเป็นจะยังคงฟรีตลอดไป',
+    isFree: 'DocSage ใช้ฟรีหรือไม่?',
+    isFreeAns: 'ใช่! DocSage สามารถดาวน์โหลดและใช้งานได้ฟรีทั้งหมด เราเสนอคุณสมบัติหลักทั้งหมดโดยไม่มีค่าใช้จ่าย เราอาจเพิ่มคุณสมบัติพรีเมียมในอนาคต แต่คุณสมบัติการแจ้งเตือนยาที่จำเป็นจะยังคงฟรีตลอดไป',
     howReminderWorks: 'ระบบแจ้งเตือนทำงานอย่างไร?',
-    howReminderWorksAns: 'เมื่อคุณตั้งค่าตารางการรับประทานยา Docsage จะส่งการแจ้งเตือนให้คุณในเวลาที่กำหนด คุณสามารถปรับแต่งเสียงและความเข้มของการแจ้งเตือนได้ แอปจะยังคงแจ้งเตือนคุณจนกว่าคุณจะยืนยันว่ารับประทานยาแล้ว',
+    howReminderWorksAns: 'เมื่อคุณตั้งค่าตารางการรับประทานยา DocSage จะส่งการแจ้งเตือนให้คุณในเวลาที่กำหนด คุณสามารถปรับแต่งเสียงและความเข้มของการแจ้งเตือนได้ แอปจะยังคงแจ้งเตือนคุณจนกว่าคุณจะยืนยันว่ารับประทานยาแล้ว',
     isSecure: 'ข้อมูลสุขภาพของฉันปลอดภัยและเป็นส่วนตัวหรือไม่?',
-    isSecureAns: 'แน่นอน ความเป็นส่วนตัวของคุณคือสิ่งสำคัญที่สุดของเรา ข้อมูลยาทั้งหมดของคุณจัดเก็บอย่างปลอดภัยบนอุปกรณ์ของคุณและไม่เคยแชร์กับบุคคลที่สาม เราปฏิบัติตามแนวทาง HIPAA และใช้การเข้ารหัสมาตรฐานอุตสาหกรรมเพื่อปกป้องข้อมูลของคุณ',
+    isSecureAns: 'แน่นอน ความเป็นส่วนตัวของคุณคือสิ่งสำคัญที่สุดของเรา ข้อมูลยาทั้งหมดของคุณจัดเก็บอย่างปลอดภัยบนอุปกรณ์ของคุณและไม่เคยแชร์กับบุคคลที่สาม เราใช้มาตรฐานอุตสาหกรรมเพื่อปกป้องข้อมูลของคุณ',
     canFamilySee: 'ครอบครัวหรือผู้ดูแลสามารถดูตารางยาของฉันได้หรือไม่?',
     canFamilySeeAns: 'ได้! คุณสมบัติการสนับสนุนผู้ดูแลของเราช่วยให้คุณแบ่งปันตารางยากับครอบครัวหรือผู้ดูแลที่คุณไว้วางใจ พวกเขาสามารถดูตารางของคุณและรับการแจ้งเตือนหากคุณพลาดมื้อยา ทำให้ทุกคนสบายใจ',
     noInternet: 'เกิดอะไรขึ้นถ้าฉันไม่มีอินเทอร์เน็ต?',
-    noInternetAns: 'Docsage ทำงานได้แม้ออฟไลน์! ตารางยาทั้งหมดของคุณจัดเก็บในอุปกรณ์ของคุณ และการแจ้งเตือนจะทำงานได้แม้ไม่มีการเชื่อมต่ออินเทอร์เน็ต เมื่อคุณกลับมาเชื่อมต่อได้ คุณสมบัติการซิงค์จะกลับมาทำงานโดยอัตโนมัติ',
-    multiplePeople: 'ฉันสามารถใช้ Docsage สำหรับหลายคนหรือสัตว์เลี้ยงได้หรือไม่?',
-    multiplePeopleAns: 'ปัจจุบัน Docsage ออกแบบมาสำหรับการใช้งานส่วนบุคคล อย่างไรก็ตาม คุณสามารถเพิ่มยาหลายชนิดสำหรับตัวคุณเองในบัญชีเดียว เรากำลังพัฒนาโปรไฟล์ครอบครัวในการอัปเดตในอนาคตเพื่อรองรับการจัดการยาสำหรับสมาชิกครอบครัวหลายคน',
+    noInternetAns: 'DocSage ทำงานได้แม้ออฟไลน์! ตารางยาทั้งหมดของคุณจัดเก็บในอุปกรณ์ของคุณ และการแจ้งเตือนจะทำงานได้แม้ไม่มีการเชื่อมต่ออินเทอร์เน็ต เมื่อคุณกลับมาเชื่อมต่อได้ คุณสมบัติการซิงค์จะกลับมาทำงานโดยอัตโนมัติ',
+    multiplePeople: 'ฉันสามารถใช้ DocSage สำหรับหลายคนหรือสัตว์เลี้ยงได้หรือไม่?',
+    multiplePeopleAns: 'ปัจจุบัน DocSage ออกแบบมาสำหรับการใช้งานส่วนบุคคล อย่างไรก็ตาม คุณสามารถเพิ่มยาหลายชนิดสำหรับตัวคุณเองในบัญชีเดียว เรากำลังพัฒนาโปรไฟล์ครอบครัวในการอัปเดตในอนาคตเพื่อรองรับการจัดการยาสำหรับสมาชิกครอบครัวหลายคน',
 
     // Footer
     quickLinks: 'ลิงก์ด่วน',
@@ -352,8 +343,8 @@ export const translations: Record<Language, Translations> = {
     accessibility: 'การเข้าถึง',
     supportCenter: 'ศูนย์สนับสนุน',
     contactUs: 'ติดต่อเรา',
-    footerDesc: 'ช่วยให้คุณไม่พลาดมื้อยา Docsage เป็นเพื่อนที่คุณไว้วางใจในการจัดการยาและรักษาสุขภาพที่ดี',
-    medicalDisclaimer: 'ข้องทางการแพทย์: Docsage ออกแบบมาเพื่อช่วยให้คุณจำได้ว่าต้องรับประทานยา แต่ไม่ใช่การทดแทนคำแนะนำทางการแพทย์ ปรึกษาแพทย์ของคุณเสมอเกี่ยวกับยาและสภาพสุขภาพของคุณ ในกรณีฉุกเฉิน โทรเรียกบริการฉุกเฉินในพื้นที่ของคุณทันที',
+    footerDesc: 'ช่วยให้คุณไม่พลาดมื้อยา DocSage เป็นเพื่อนที่คุณไว้วางใจในการจัดการยาและรักษาสุขภาพที่ดี',
+    medicalDisclaimer: 'ข้องทางการแพทย์: DocSage ออกแบบมาเพื่อช่วยให้คุณจำได้ว่าต้องรับประทานยา แต่ไม่ใช่การทดแทนคำแนะนำทางการแพทย์ ปรึกษาแพทย์ของคุณเสมอเกี่ยวกับยาและสภาพสุขภาพของคุณ ในกรณีฉุกเฉิน โทรเรียกบริการฉุกเฉินในพื้นที่ของคุณทันที',
 
     // App mockup
     goodMorning: 'สวัสดีตอนเช้า!',
