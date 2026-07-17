@@ -1,6 +1,6 @@
 import { Bell, Star } from 'lucide-react';
 import { useLanguage } from '../i18n';
-import sampleScreen from './samplescreen.jpg';
+import sampleScreen from './home.jpg';
 
 const APP_STORE_URL = 'https://apps.apple.com/th/app/dosebuddy-medication-tracker/id6763342414?l=th';
 const PLAY_STORE_URL = '#';
