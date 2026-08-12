@@ -1,4 +1,4 @@
-import { Mail, Facebook, Twitter, Instagram, Linkedin, Apple } from 'lucide-react';
+import { Mail, Facebook, Apple } from 'lucide-react';
 import { useLanguage } from '../i18n';
 import logo from './logo-badge.png';
 
@@ -24,10 +24,7 @@ const Footer = () => {
   ];
 
   const socialLinks = [
-    { name: 'Facebook', icon: Facebook, href: 'https://facebook.com/docsage' },
-    { name: 'Twitter', icon: Twitter, href: 'https://twitter.com/docsage' },
-    { name: 'Instagram', icon: Instagram, href: 'https://instagram.com/docsage' },
-    { name: 'LinkedIn', icon: Linkedin, href: 'https://linkedin.com/company/docsage' },
+    { name: 'Facebook', icon: Facebook, href: 'https://www.facebook.com/profile.php?id=61572127352021' },
   ];
 
   return (
