@@ -1,7 +1,7 @@
 import { Plus, Clock, Bell } from 'lucide-react';
 import { useLanguage } from '../i18n';
 
-const APP_STORE_URL = 'https://apps.apple.com/th/app/dosebuddy-medication-tracker/id6763342414?l=th';
+const APP_STORE_URL = 'https://apps.apple.com/app/id6763342414';
 
 const HowItWorks = () => {
   const { t } = useLanguage();

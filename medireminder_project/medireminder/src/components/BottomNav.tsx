@@ -50,7 +50,11 @@ const BottomNav = () => {
     // section anchor always starts at the top of the viewport.
     const id = href.replace('#', '');
     const target = document.getElementById(id);
-    if (!target) return;
+    if (!target) {
+      // Not on the home page (e.g. /privacy): go back to the section there
+      window.location.href = '/' + href;
+      return;
+    }
 
     // Instantly snap to top, then smooth-scroll to section
     window.scrollTo({ top: 0, behavior: 'instant' });
@@ -76,9 +80,10 @@ const BottomNav = () => {
           const label = t[item.labelKey];
 
           return (
-            <button
+            <a
               key={item.id}
-              onClick={() => handleNav(item.href)}
+              href={item.href}
+              onClick={(e) => { e.preventDefault(); handleNav(item.href); }}
               className={`flex-1 flex flex-col items-center justify-center gap-0.5 transition-all duration-200 relative
                 ${isActive ? 'text-primary' : 'text-gray-400 active:text-primary'}`}
               aria-label={label}
@@ -107,7 +112,7 @@ const BottomNav = () => {
                 {/* Shorten "How It Works" to fit */}
                 {item.labelKey === 'howItWorks' ? 'How It Works' : label}
               </span>
-            </button>
+            </a>
           );
         })}
       </div>

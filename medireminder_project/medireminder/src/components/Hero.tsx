@@ -1,8 +1,8 @@
-import { Bell, Pill, Star } from 'lucide-react';
+import { Bell, Pill } from 'lucide-react';
 import { useLanguage } from '../i18n';
 import sampleScreen from './home.jpg';
 
-const APP_STORE_URL = 'https://apps.apple.com/th/app/dosebuddy-medication-tracker/id6763342414?l=th';
+const APP_STORE_URL = 'https://apps.apple.com/app/id6763342414';
 const PLAY_STORE_URL = '#';
 
 const Hero = () => {
@@ -56,22 +56,7 @@ const Hero = () => {
                   <p className="font-semibold text-sm">App Store</p>
                 </div>
               </a>
-              <div
-                className="flex items-center gap-3 bg-gray-100 text-gray-400 border-2 border-gray-200 px-5 py-3 rounded-xl cursor-not-allowed justify-center sm:justify-start relative"
-                aria-label="Google Play – Coming Soon"
-                title="Coming Soon"
-              >
-                <svg className="w-7 h-7 flex-shrink-0 opacity-40" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 01-.61-.92V2.734a1 1 0 01.609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 010 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/>
-                </svg>
-                <div className="text-left leading-tight">
-                  <p className="text-xs opacity-60">Get it on</p>
-                  <p className="font-semibold text-sm">Google Play</p>
-                </div>
-                <span className="absolute -top-2 -right-2 bg-amber-400 text-white text-[9px] font-bold px-1.5 py-0.5 rounded-full leading-none">
-                  SOON
-                </span>
-              </div>
+              <p className="self-center text-sm text-gray-500">{t.iosAndroid}</p>
             </div>
 
             {/* Trust indicators */}
@@ -85,17 +70,6 @@ const Hero = () => {
                 <div>
                   <p className="text-sm font-bold text-gray-800">20+</p>
                   <p className="text-xs text-gray-500">{t.downloads}</p>
-                </div>
-              </div>
-              <div className="flex items-center gap-2">
-                <div className="flex gap-0.5" aria-label="5 out of 5 stars">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="w-3.5 h-3.5 text-amber-400 fill-current" aria-hidden="true" />
-                  ))}
-                </div>
-                <div>
-                  <p className="text-sm font-bold text-gray-800">5/5</p>
-                  <p className="text-xs text-gray-500">{t.appRating}</p>
                 </div>
               </div>
             </div>

@@ -2,24 +2,21 @@ import { Facebook, Apple } from 'lucide-react';
 import { useLanguage } from '../i18n';
 import logo from './logo-badge.png';
 
-const APP_STORE_URL = 'https://apps.apple.com/th/app/dosebuddy-medication-tracker/id6763342414?l=th';
-const PLAY_STORE_URL = '#';
+const APP_STORE_URL = 'https://apps.apple.com/app/id6763342414';
 
 const Footer = () => {
   const { t } = useLanguage();
   const currentYear = new Date().getFullYear();
 
   const quickLinks = [
-    { name: t.home, href: '#home' },
-    { name: t.features, href: '#features' },
-    { name: t.howItWorks, href: '#how-it-works' },
-    { name: t.faq, href: '#faq' },
+    { name: t.home, href: '/#home' },
+    { name: t.features, href: '/#features' },
+    { name: t.howItWorks, href: '/#how-it-works' },
+    { name: t.faq, href: '/#faq' },
   ];
 
   const resources = [
     { name: t.privacyPolicy, href: '/privacy' },
-    { name: t.termsOfService, href: '/terms' },
-    { name: t.accessibility, href: '/accessibility' },
   ];
 
   const socialLinks = [
@@ -36,7 +33,7 @@ const Footer = () => {
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-10 mb-12">
           {/* Brand */}
           <div className="sm:col-span-2 lg:col-span-1">
-            <a href="#home" className="flex items-center gap-2 mb-5" aria-label="DocSage home">
+            <a href="/#home" className="flex items-center gap-2 mb-5" aria-label="DocSage home">
               <img src={logo} alt="DocSage logo" className="h-9 w-auto object-contain rounded-lg flex-shrink-0" />
               <span className="text-xl font-bold">
                 Doc<span className="text-primary-light">Sage</span>
@@ -60,16 +57,7 @@ const Footer = () => {
                 </svg>
                 <span className="text-gray-300">App Store</span>
               </a>
-              <div
-                className="flex items-center gap-2 bg-gray-800 px-3 py-2 rounded-lg text-sm cursor-not-allowed opacity-50 relative"
-                title="Coming Soon"
-                aria-label="Google Play – Coming Soon"
-              >
-                <svg className="w-5 h-5 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 01-.61-.92V2.734a1 1 0 01.609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 010 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/>
-                </svg>
-                <span className="text-gray-400">Google Play — Soon</span>
-              </div>
+              <p className="text-gray-400 text-sm px-1">{t.iosAndroid}</p>
             </div>
 
             {/* Social links */}
@@ -135,8 +123,6 @@ const Footer = () => {
             <nav className="flex flex-wrap items-center justify-center gap-4" aria-label="Legal links">
               {[
                 { label: t.privacyPolicy, href: '/privacy' },
-                { label: t.termsOfService, href: '/terms' },
-                { label: 'Cookie Policy', href: '/cookies' },
               ].map((link) => (
                 <a key={link.label} href={link.href} className="text-xs text-gray-500 hover:text-primary-light transition-colors">
                   {link.label}

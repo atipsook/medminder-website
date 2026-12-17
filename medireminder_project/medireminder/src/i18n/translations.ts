@@ -208,7 +208,7 @@ export const translations: Record<Language, Translations> = {
     // FAQ
     faqTitle: 'Frequently Asked',
     faqTitleAccent: 'Questions',
-    faqSubtitle: "Got questions? We've got answers. If you can't find what you're looking for, feel free to contact our support team.",
+    faqSubtitle: "Got questions? We've got answers. If you can't find what you're looking for, message us on our Facebook page.",
     isFree: 'Is DocSage free to use?',
     isFreeAns: 'Yes! DocSage is completely free to download and use. We offer all core features at no cost. We may introduce premium features in the future, but all essential medication reminder functionality will remain free forever.',
     howReminderWorks: 'How does the reminder system work?',
@@ -218,9 +218,9 @@ export const translations: Record<Language, Translations> = {
     canFamilySee: 'Can family members or caregivers see my medication schedule?',
     canFamilySeeAns: "Not yet. Family sharing is on our roadmap. For now, each person keeps their own schedule in DocSage on their own phone.",
     noInternet: 'What happens if I don\'t have internet access?',
-    noInternetAns: 'DocSage works completely offline! All your medication schedules are stored locally on your device, and reminders will work even without an internet connection. When you regain connectivity, any sync features will resume automatically.',
+    noInternetAns: 'DocSage works completely offline! All your medication schedules are stored locally on your device, and reminders will work even without an internet connection.',
     multiplePeople: 'Can I use DocSage for multiple people or pets?',
-    multiplePeopleAns: "Currently, DocSage is designed for individual use. However, you can add multiple medications for yourself in one account. We're working on adding family profiles in future updates to support managing medications for multiple family members.",
+    multiplePeopleAns: "Currently, DocSage is designed for individual use. You can add as many of your own medications as you need, with no account required. We're working on adding family profiles in future updates to support managing medications for multiple family members.",
 
     // Footer
     quickLinks: 'Quick Links',
@@ -326,7 +326,7 @@ export const translations: Record<Language, Translations> = {
     // FAQ
     faqTitle: 'คำถาม',
     faqTitleAccent: 'ที่พบบ่อย',
-    faqSubtitle: 'มีคำถามหรือไม่? เรามีคำตอบ หากคุณไม่พบสิ่งที่ต้องการ ติดต่อทีมสนับสนุนของเราได้เลย',
+    faqSubtitle: 'มีคำถามหรือไม่? เรามีคำตอบ หากคุณไม่พบสิ่งที่ต้องการ ส่งข้อความหาเราทางเพจ Facebook ได้เลย',
     isFree: 'DocSage ใช้ฟรีหรือไม่?',
     isFreeAns: 'ใช่! DocSage สามารถดาวน์โหลดและใช้งานได้ฟรีทั้งหมด เราเสนอคุณสมบัติหลักทั้งหมดโดยไม่มีค่าใช้จ่าย เราอาจเพิ่มคุณสมบัติพรีเมียมในอนาคต แต่คุณสมบัติการแจ้งเตือนยาที่จำเป็นจะยังคงฟรีตลอดไป',
     howReminderWorks: 'ระบบแจ้งเตือนทำงานอย่างไร?',
@@ -336,9 +336,9 @@ export const translations: Record<Language, Translations> = {
     canFamilySee: 'ครอบครัวหรือผู้ดูแลสามารถดูตารางยาของฉันได้หรือไม่?',
     canFamilySeeAns: 'ยังไม่ได้ในตอนนี้ ฟีเจอร์แชร์กับครอบครัวอยู่ในแผนของเรา ตอนนี้แต่ละคนใช้ DocSage บนโทรศัพท์ของตัวเอง',
     noInternet: 'เกิดอะไรขึ้นถ้าฉันไม่มีอินเทอร์เน็ต?',
-    noInternetAns: 'DocSage ทำงานได้แม้ออฟไลน์! ตารางยาทั้งหมดของคุณจัดเก็บในอุปกรณ์ของคุณ และการแจ้งเตือนจะทำงานได้แม้ไม่มีการเชื่อมต่ออินเทอร์เน็ต เมื่อคุณกลับมาเชื่อมต่อได้ คุณสมบัติการซิงค์จะกลับมาทำงานโดยอัตโนมัติ',
+    noInternetAns: 'DocSage ทำงานได้แม้ออฟไลน์! ตารางยาทั้งหมดของคุณจัดเก็บในอุปกรณ์ของคุณ และการแจ้งเตือนจะทำงานได้แม้ไม่มีการเชื่อมต่ออินเทอร์เน็ต',
     multiplePeople: 'ฉันสามารถใช้ DocSage สำหรับหลายคนหรือสัตว์เลี้ยงได้หรือไม่?',
-    multiplePeopleAns: 'ปัจจุบัน DocSage ออกแบบมาสำหรับการใช้งานส่วนบุคคล อย่างไรก็ตาม คุณสามารถเพิ่มยาหลายชนิดสำหรับตัวคุณเองในบัญชีเดียว เรากำลังพัฒนาโปรไฟล์ครอบครัวในการอัปเดตในอนาคตเพื่อรองรับการจัดการยาสำหรับสมาชิกครอบครัวหลายคน',
+    multiplePeopleAns: 'ปัจจุบัน DocSage ออกแบบมาสำหรับการใช้งานส่วนบุคคล คุณสามารถเพิ่มยาของตัวเองได้หลายชนิดโดยไม่ต้องสมัครบัญชี เรากำลังพัฒนาโปรไฟล์ครอบครัวในการอัปเดตในอนาคตเพื่อรองรับการจัดการยาสำหรับสมาชิกครอบครัวหลายคน',
 
     // Footer
     quickLinks: 'ลิงก์ด่วน',

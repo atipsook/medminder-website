@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { useLanguage, LanguageSwitcher } from '../i18n';
 import logo from './logo-badge.png';
 
-const APP_STORE_URL = 'https://apps.apple.com/th/app/dosebuddy-medication-tracker/id6763342414?l=th';
+const APP_STORE_URL = 'https://apps.apple.com/app/id6763342414';
 
 const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
@@ -15,10 +15,10 @@ const Navbar = () => {
   }, []);
 
   const navLinks = [
-    { name: t.home, href: '#home' },
-    { name: t.features, href: '#features' },
-    { name: t.howItWorks, href: '#how-it-works' },
-    { name: t.faq, href: '#faq' },
+    { name: t.home, href: '/#home' },
+    { name: t.features, href: '/#features' },
+    { name: t.howItWorks, href: '/#how-it-works' },
+    { name: t.faq, href: '/#faq' },
   ];
 
   return (
@@ -32,7 +32,7 @@ const Navbar = () => {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
-          <a href="#home" className="flex items-center space-x-2 flex-shrink-0" aria-label="DocSage home">
+          <a href="/#home" className="flex items-center space-x-2 flex-shrink-0" aria-label="DocSage home">
             <img src={logo} alt="DocSage logo" className="h-9 w-auto object-contain" />
             <span className="text-lg font-bold text-gray-800 whitespace-nowrap">
               Doc<span className="text-primary">Sage</span>

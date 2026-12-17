@@ -29,8 +29,8 @@ const Benefits = () => {
       icon: Users,
       title: t.easyForEveryone,
       description: t.easyForEveryoneDesc,
-      stat: '5/5',
-      statLabel: t.easeOfUse,
+      stat: '',
+      statLabel: '',
       bgColor: 'bg-accent/10',
       iconColor: 'text-accent-dark',
       statColor: 'text-accent-dark',
@@ -76,10 +76,12 @@ const Benefits = () => {
                 {benefit.description}
               </p>
 
-              <div className="flex items-baseline gap-2">
-                <span className={`text-3xl md:text-4xl font-bold ${benefit.statColor}`}>{benefit.stat}</span>
-                <span className="text-gray-500 text-sm">{benefit.statLabel}</span>
-              </div>
+              {benefit.stat && (
+                <div className="flex items-baseline gap-2">
+                  <span className={`text-3xl md:text-4xl font-bold ${benefit.statColor}`}>{benefit.stat}</span>
+                  <span className="text-gray-500 text-sm">{benefit.statLabel}</span>
+                </div>
+              )}
             </article>
           ))}
         </div>
