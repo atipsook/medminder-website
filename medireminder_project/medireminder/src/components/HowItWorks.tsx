@@ -16,6 +16,8 @@ const HowItWorks = () => {
       bgLight: 'bg-primary-50',
       image: '/images/addmed.jpg',
       imageAlt: 'Adding a new medicine in the DocSage medicine reminder app',
+      imageWidth: 894,
+      imageHeight: 1830,
     },
     {
       number: '2',
@@ -26,6 +28,8 @@ const HowItWorks = () => {
       bgLight: 'bg-secondary-50',
       image: '/images/schedule.jpg',
       imageAlt: 'Setting up a daily medication schedule with dose times in DocSage',
+      imageWidth: 895,
+      imageHeight: 1829,
     },
     {
       number: '3',
@@ -36,6 +40,8 @@ const HowItWorks = () => {
       bgLight: 'bg-amber-50',
       image: '/images/home.jpg',
       imageAlt: 'DocSage pill reminder notification that improves medicine adherence',
+      imageWidth: 897,
+      imageHeight: 1828,
     },
   ];
 
@@ -91,6 +97,8 @@ const HowItWorks = () => {
                   src={step.image}
                   alt={step.imageAlt}
                   loading="lazy"
+                  width={step.imageWidth}
+                  height={step.imageHeight}
                   className="w-full h-auto block"
                 />
               </div>

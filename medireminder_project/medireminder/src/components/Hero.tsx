@@ -1,4 +1,4 @@
-import { Bell, Star } from 'lucide-react';
+import { Bell, Pill, Star } from 'lucide-react';
 import { useLanguage } from '../i18n';
 import sampleScreen from './home.jpg';
 
@@ -78,7 +78,7 @@ const Hero = () => {
             <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 sm:gap-6 pt-5 border-t border-gray-100">
               <div className="flex items-center gap-2">
                 <div className="flex -space-x-1">
-                  {['bg-primary', 'bg-secondary', 'bg-accent', 'bg-purple-400'].map((c, i) => (
+                  {['bg-primary', 'bg-secondary', 'bg-accent', 'bg-primary-dark'].map((c, i) => (
                     <div key={i} className={`w-6 h-6 ${c} rounded-full border-2 border-white`} aria-hidden="true" />
                   ))}
                 </div>
@@ -110,6 +110,8 @@ const Hero = () => {
                   <img
                     src={sampleScreen}
                     alt="DocSage app home screen showing medicine reminders"
+                    width={897}
+                    height={1828}
                     className="w-full h-auto block"
                   />
                 </div>
@@ -122,23 +124,21 @@ const Hero = () => {
                     <Bell className="w-3.5 h-3.5 text-white" />
                   </div>
                   <div className="min-w-0">
-                    <p className="text-xs font-semibold text-gray-800 truncate">Dose taken ✓</p>
-                    <p className="text-xs text-gray-400">Just now</p>
+                    <p className="text-xs font-semibold text-gray-800 truncate">{t.heroDoseTaken}</p>
+                    <p className="text-xs text-gray-500">{t.heroJustNow}</p>
                   </div>
                 </div>
               </div>
 
-              {/* Floating caregiver badge */}
+              {/* Floating low-stock badge (a real app feature) */}
               <div className="absolute -bottom-3 -left-3 sm:-left-5 bg-white rounded-2xl shadow-soft p-2.5 border border-gray-100">
                 <div className="flex items-center gap-2">
-                  <span className="text-base" aria-hidden="true">👨‍👩‍👧</span>
+                  <div className="w-7 h-7 bg-accent/15 rounded-full flex items-center justify-center flex-shrink-0">
+                    <Pill className="w-3.5 h-3.5 text-accent-dark" aria-hidden="true" />
+                  </div>
                   <div>
-                    <p className="text-xs font-semibold text-gray-800">Family shared</p>
-                    <div className="flex gap-0.5">
-                      {[...Array(5)].map((_, i) => (
-                        <Star key={i} className="w-2.5 h-2.5 text-amber-400 fill-current" aria-hidden="true" />
-                      ))}
-                    </div>
+                    <p className="text-xs font-semibold text-gray-800">{t.heroStockTitle}</p>
+                    <p className="text-xs text-gray-500">{t.heroStockText}</p>
                   </div>
                 </div>
               </div>

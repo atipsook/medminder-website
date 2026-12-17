@@ -76,7 +76,7 @@ const FAQ = () => {
             FAQ
           </span>
           <h2 id="faq-heading" className="section-title">
-            {t.faqTitle} <span className="text-primary">Questions</span>
+            {t.faqTitle} <span className="text-primary">{t.faqTitleAccent}</span>
           </h2>
           <p className="section-subtitle">
             {t.faqSubtitle}
@@ -101,19 +101,6 @@ const FAQ = () => {
               />
             ))}
           </div>
-        </div>
-
-        {/* Contact CTA */}
-        <div className="mt-10 text-center">
-          <p className="text-gray-500 mb-4 text-sm md:text-base">
-            {t.faqContact}
-          </p>
-          <a
-            href="mailto:support@docsage.com"
-            className="btn-secondary inline-flex items-center gap-2 text-sm"
-          >
-            {t.contactSupport}
-          </a>
         </div>
       </div>
     </section>

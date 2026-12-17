@@ -19,9 +19,9 @@ module.exports = {
       colors: {
         // Healthcare-focused colors
         primary: {
-          DEFAULT: '#0891B2', // Cyan 600 - main brand color
+          DEFAULT: '#0E7490', // DocSage teal, same as the app's primary (AA with white text)
           light: '#22D3EE', // Cyan 400 - light variant
-          dark: '#0E7490', // Cyan 700 - dark variant
+          dark: '#155E75', // hover
           50: '#ECFEFF',
           100: '#CFFAFE',
           500: '#06B6D4',

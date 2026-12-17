@@ -1,4 +1,4 @@
-import { Mail, Facebook, Apple } from 'lucide-react';
+import { Facebook, Apple } from 'lucide-react';
 import { useLanguage } from '../i18n';
 import logo from './logo-badge.png';
 
@@ -20,7 +20,6 @@ const Footer = () => {
     { name: t.privacyPolicy, href: '/privacy' },
     { name: t.termsOfService, href: '/terms' },
     { name: t.accessibility, href: '/accessibility' },
-    { name: t.supportCenter, href: 'mailto:support@docsage.com' },
   ];
 
   const socialLinks = [
@@ -28,13 +27,13 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="bg-gray-900 text-white pt-14 pb-8" itemScope itemType="https://schema.org/Organization">
+    <footer className="bg-gray-900 text-white pt-14 pb-24 md:pb-8" itemScope itemType="https://schema.org/Organization">
       <meta itemProp="name" content="DocSage" />
       <meta itemProp="url" content="https://docsage.app/" />
 
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         {/* Main Footer Content */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-10 mb-12">
           {/* Brand */}
           <div className="sm:col-span-2 lg:col-span-1">
             <a href="#home" className="flex items-center gap-2 mb-5" aria-label="DocSage home">
@@ -123,19 +122,6 @@ const Footer = () => {
                   </a>
                 </li>
               ))}
-            </ul>
-          </div>
-
-          {/* Contact */}
-          <div>
-            <h4 className="text-sm font-semibold uppercase tracking-wider text-gray-300 mb-5">{t.contactUs}</h4>
-            <ul className="space-y-3" role="list">
-              <li>
-                <a href="mailto:support@docsage.com" className="flex items-start gap-3 text-gray-400 hover:text-primary-light transition-colors group">
-                  <Mail className="w-4 h-4 text-primary mt-0.5 flex-shrink-0 group-hover:text-primary-light" aria-hidden="true" />
-                  <span className="text-sm" itemProp="email">support@docsage.com</span>
-                </a>
-              </li>
             </ul>
           </div>
         </div>

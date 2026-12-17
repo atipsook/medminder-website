@@ -1,4 +1,4 @@
-import { Bell, CalendarClock, Activity, HeartHandshake, CheckCircle } from 'lucide-react';
+import { Bell, CalendarClock, Activity, Pill, CheckCircle } from 'lucide-react';
 import { useLanguage } from '../i18n';
 
 const Features = () => {
@@ -30,12 +30,12 @@ const Features = () => {
       borderColor: 'border-amber-100 hover:border-amber-200',
     },
     {
-      icon: HeartHandshake,
+      icon: Pill,
       title: t.caregiverSupport,
       description: t.caregiverSupportDesc,
-      lightColor: 'bg-purple-50',
-      iconColor: 'text-purple-500',
-      borderColor: 'border-purple-100 hover:border-purple-200',
+      lightColor: 'bg-amber-50',
+      iconColor: 'text-accent-dark',
+      borderColor: 'border-amber-100 hover:border-amber-200',
     },
   ];
 
@@ -84,6 +84,8 @@ const Features = () => {
               src="/images/promotepic2.webp"
               alt="DocSage medicine tracker dashboard showing today's medication schedule and adherence progress"
               loading="lazy"
+              width={1000}
+              height={667}
               className="w-full h-auto block"
             />
           </div>
